@@ -1,13 +1,23 @@
 import { Component } from '@angular/core';
-import { IonHeader, IonToolbar, IonTitle, IonContent } from '@ionic/angular/standalone';
-import { ExploreContainerComponent } from '../explore-container/explore-container.component';
+import { IonicModule } from '@ionic/angular';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-tab3',
+  standalone: true,
+  imports: [IonicModule, CommonModule],
   templateUrl: 'tab3.page.html',
-  styleUrls: ['tab3.page.scss'],
-  imports: [IonHeader, IonToolbar, IonTitle, IonContent, ExploreContainerComponent],
+  styleUrls: ['tab3.page.scss']
 })
 export class Tab3Page {
-  constructor() {}
+  user = {
+    nome: 'Maria Eduarda Araujo de Carvalho',
+    matricula: '24104930',
+    turma: 'ADS0301N',
+    unidade: 'Campo Grande - RJ',
+    horario: 'Noite',
+    foto: 'assets/foto.jpg'
+  };
 }
+
+

@@ -1,17 +1,26 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Tab 3
-    </ion-title>
+<ion-header>
+  <ion-toolbar color="success">
+    <ion-title>Minhas Informações</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 3</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content class="ion-padding text-center">
+  <ion-card>
+    <img [src]="user.foto" alt="foto" />
 
-  <app-explore-container name="Tab 3 page"></app-explore-container>
+    <ion-card-header>
+      <ion-card-title>{{ user.nome }}</ion-card-title>
+      <ion-card-subtitle>Matrícula: {{ user.matricula }}</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      <p><strong>Turma:</strong> {{ user.turma }}</p>
+      <p><strong>Unidade:</strong> {{ user.unidade }}</p>
+      <p><strong>Horário:</strong> {{ user.horario }}</p>
+    </ion-card-content>
+  </ion-card>
+
 </ion-content>
+
+
+
